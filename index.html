@@ -9,9 +9,10 @@
        <!-- shery css  -->
        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/aayushchouhan24/sheryjs@main/dist/Shery.css" />
        <!-- remixicon cdn  -->
+      
        <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
 
-
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
        <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Handjet:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
@@ -26,64 +27,258 @@
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=SUSE:wght@100..800&display=swap" rel="stylesheet">
        <!-- css file  -->
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Let's Talk</title>
+        <link href="
+    https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.css
+    " rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=SUSE:wght@100..800&display=swap" rel="stylesheet">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+        
     <link rel="stylesheet" href="style.css">
+
+
 </head>
 <body>
-    <main>
+    <main id="main">
         
-
-        <section class="Hero">
+        <div class="chat">
+            <a href="chatbox.html"><i class="fa-solid fa-comments"></i></a>
+            
+        </div>
+        <section class="loader"></section>
+        <section class="Hero" data-scroll data-scroll-speed="-2.5">
             <div class="video">
-                <video autoplay muted  loop src="hbg.mp4"></video>
+                <video autoplay muted loop src="hbg.mp4"></video>
             </div>
             
-            <div class="content">
+            <div class="conten">
                 <nav class="navbar">
                     <div class="left">
-                            <a href="">Get Help</a>
-                            <a href="">About Us</a>
+                            <a href="#page4" class="about">About Us</a>
                             <a href="">Learning Centre</a>
                     </div>
                     <div class="mid">
-                        <h4>Let's talk</h4>
+                        <h4 class="logo"><a href="psy.html"> Let's talk </a></h4>
                     </div>
                     <div class="right">
-                        <button class="login">LOG IN</button>
-                        <button class="reg">REGISTER</button>
+                        <button class="login"><a href="login.html">LOG IN</a></button>
+                        <button class="reg"><a href="register.html">REGISTER</a></button>
                     </div>
                 </nav>
-    
-                <h1>Mental Health</h1>
+                <h5>Your path to wellness begins here...</h5>
+                <h1 id="mental">
+                    <span>M</span><span>e</span><span>n</span><span>t</span><span>a</span><span>l</span> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <span>H</span><span>e</span><span>a</span><span>l</span><span>t</span><span>h</span>
+                </h1>
+                
             </div>
         </section>
         
-    </main>
-    <section class="page2">
+    
+    <section class="page2" data-scroll data-scroll-speed="0">
+        <div id="page2">
+            
+            <h1 id="first">Explore common Mental Disorders <br> & find help</h1>
+           <div class="container">
+            <div class="elem">
+                <div id="top">
+                    <img src="images/img-1.png" alt="">
+                </div>
+                <div class="bottom">
+                    <h1>Depression</h1>
+                    <p>Persistent sadness, loss of interest in activities, <br>  and changes in sleep and appetite.  <br> Can lead to significant impairment in daily functioning.
+                    </p>
+                </div>
+            </div>
+            <div class="elem">
+                <div id="top">
+                    <img src="images/img-2.png" alt="">
+                </div>
+                <div class="bottom">
+                    <h1>Anxiety Disorders</h1>
+                    <p>Includes Generalized Anxiety Disorder (GAD), Panic Disorder, and Social <br>  Anxiety Disorder, marked by excessive worry, <br>  fear, or panic attacks.
+                    </p>
+                </div>
+            </div>
+            <div class="elem">
+                <div id="top">
+                    <img src="images/img-3.png" alt="">
+                </div>
+                <div class="bottom">
+                    <h1> Bipolar Disorder</h1>
+                    <p>Characterized by extreme mood swings between manic <br>  highs and depressive lows, affecting behavior, <br>  energy levels, and daily functioning.
+                    </p>
+                </div>
+            </div>
+            <div class="elem">
+                <div id="top">
+                    <img src="images/img-4.png" alt="">
+                </div>
+                <div class="bottom">
+                    <h1>Obsessive-Compulsive Disorder(OCD)</h1>
+                    <p>Features intrusive thoughts and repetitive  <br> behaviors or mental acts  performed to <br>  reduce anxiety.
+                    </p>
+                </div>
+            </div>
+            <div class="elem">
+                <div id="top">
+                    <img src="images/img-1.png" alt="">
+                </div>
+                <div class="bottom">
+                    <h1>Post-Traumatic Stress Disorder (PTSD)</h1>
+                    <p>Develops after experiencing or witnessing a <br> traumatic event, leading to flashbacks,<br> nightmares, and severe anxiety..
+                    </p>
+                </div>
+            </div> <div class="elem">
+                <div id="top">
+                    <img src="images/img-1.png" alt="">
+                </div>
+                <div class="bottom">
+                    <h1>Obsessive-Compulsive Disorder(OCD)</h1>
+                    <p>Features intrusive thoughts and repetitive  <br> behaviors or mental acts  performed to  <br> reduce anxiety.
+                    </p>
+                </div>
+            </div> <div class="elem">
+                <div id="top">
+                    <img src="images/img-3.png" alt="">
+                </div>
+                <div class="bottom">
+                    <h1>Obsessive-Compulsive Disorder(OCD)</h1>
+                    <p>Features intrusive thoughts and repetitive <br>  behaviors or mental acts  performed to  <br> reduce anxiety.
+                    </p>
+                </div>
+            </div>
+        </div>
+        </div>
     </section>
-    <footer></footer>
-       <!-- locomotive js  -->
-       <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.5.4/dist/locomotive-scroll.js"></script>
+    <section class="page3">
+        <div id="page3">
+            <div class="top-content">
+                <h1>Why its important to care for your mental health </h1>
+                <p id="p" >Caring for your mental health is vital because it influences your overall well-being, productivity, and relationships. A healthy mind helps you manage stress, make better decisions, and enjoy life more fully. It also strengthens your resilience, enabling you to bounce back from challenges. Prioritizing mental health leads to a balanced life, where you can thrive both personally and professionally.</p>
+               <a href="https://psychcentral.com/blog" target="_blank"> <button id="LEARN">LEARN MORE</button> </a>
+            </div>
+            <div class="bottom-box">
+                <div class="box" id="box1" >
+                    <div class="upper-content" id="upper-content2">
+                        <h2  class="color"  >1<span>in</span>5</h2>
+                    </div>
+                    <div class="lower-content"  >
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero, inventore.</p>
+                    </div>
+                </div>
+                <div class="box" id="box2" >
+                    <div class="upper-content" >
+                        <h2 >1<span>in</span>20</h2>
+                    </div>
+                    <div class="lower-content" id="lower-content2" >
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero, inventore.</p>
+                    </div>
+                </div>
+                <div class="box" id="box3" >
+                    <div class="upper-content" id="upper-content2"
+                    >
+                        <h2 class="color" >50%</h2>
+                    </div>
+                    <div class="lower-content">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero, inventore.</p>
+                    </div>
+                </div>
+                <div class="box" id="box4" >
+                    <div class="upper-content">
+                        <h2>16,5%</h2>
+                    </div>
+                    <div class="lower-content" id="lower-content2" >
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero, inventore.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    
+    </section>
 
-       <!-- gsap cdn  -->
-       <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"
-           integrity="sha512-16esztaSRplJROstbIIdwX3N97V1+pZvV33ABoG1H2OyTttBxEGkTsoIVsiP1iaTtM8b3+hu2kB6pQ4Clr5yug=="
-           crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-           
-       <!-- scrolltrigger cdn  -->
-       <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"
-           integrity="sha512-Ic9xkERjyZ1xgJ5svx3y0u3xrvfT/uPkV99LBwe68xjy/mGtO+4eURHZBW2xW4SZbFrF1Tf090XqB+EVgXnVjw=="
-           crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <section class="page4" id="page4">
+
+        <h1 class="h11">Our Experts</h1>
+        <p>The Let's Talk experts team is a group of people <br> dedicated to providing you with empowering, evidence-based mental <br> health information, resources and tools.</p>
+        <div id="second">
+
+                
+            <div class="theplug elem1" >
+                <a href=""><img src="psy1.jpg" alt="" id="plugimg"></a>
+                <i class="fa-solid fa-circle-arrow-right"></i><h1 class="theplugh elemh">Jerome Bell, Ph.d.</h1> <p>Executive Director & <br>Editor In chief
+                </p> <h6>01</h6>
+            </div>
+            <div class="exp elem1">
+                <a href=""><img src="psy2.jpg" alt="" id="expimg"></a>
+                <i class="fa-solid fa-circle-arrow-right"></i><h1 class="exph elemh">Dr. Helen Sengal </h1><p> Media &<br> chief</p> <h6>02</h6>
+            </div>
+            <div class="hudu elem1">
+                <a href=""><img src="psy3.jpg" alt="" id="huduimg"></a>
+                <i class="fa-solid fa-circle-arrow-right"></i><h1 class="huduh elemh">Sam Strike, Ph.D.</h1> <p>Managing Editor & <br>Therapist</p><h6>03</h6>
+            </div>
+            
+        </div>
+    </section>
+
+    <footer id="footer">
+        <div class="container">
+            <div class="col1">
+                
+                <h6 id="h6">Contact Us</h6>
+                <p><span>Address:</span>43, Bhawarkua Sqaure, Indore M.P., India</p>
+                <p><span>Phone:</span>+91 6232695787</p>
+                <p><span>Hours:</span>10:00 AM TO 06:00 PM, Mon to Sat</p>
+                <h6 id="h61">Follow Us</h6>
+                <div class="icons">
+                    <a><i class="fa-brands fa-facebook" ></i></a>
+                    <a><i class="fa-brands fa-instagram"></i></a>
+                    <a><i class="fa-brands fa-linkedin" ></i></a>
+                    <a><i class="fa-brands fa-twitter" ></i></a>
+                    <a><i class="fa-brands fa-youtube" ></i></a>
+                </div>
+            </div>
+            <div class="col1 about-us">
+                
+                <h6 id="h6">About Us</h6>
+                <p>About Us</p>
+                <p>Services</p>
+                <p>Privacy Policy</p>
+                <p>Terms & Conditions</p>
+            </div>
+
+            <div class="col1 about-us">
+                
+                <h6 id="h6">My Account</h6>
+                <p>Sign in</p>
+                <p>History</p>
+                <p>Favourites</p>
+                <p>Help</p>
+            </div>
+
+
+
+
+            
+        </div>
+    </footer>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" integrity="sha512-7eHRwcbYkK4d9g/6tD/mhkf++eoTHwpNM9woBxtPUBWm67zeAfFC+HrdoE2GanKeocly/VxeLvIqwvCdk7qScg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" integrity="sha512-onMTRKJBKz8M1TnqqDuGBlowlH0ohFzMXYRNebz+yOcc5TQr/zAKsthzhuv0hiyUKEiQEQXEynnXCvNTOk50dg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
    
-       <!-- Three JS cdn  -->
-       <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.155.0/three.min.js"></script>
-   
-       <!-- controlKit for debunging -->
-       <script src="https://cdn.jsdelivr.net/gh/automat/controlkit.js@master/bin/controlKit.min.js"></script>
-   
-       <!-- Shery JS cdn  -->
-       <script type="text/javascript"
-           src="https://cdn.jsdelivr.net/gh/aayushchouhan24/sheryjs@main/dist/Shery.js"></script>
-   
-    <script src="script.js"></script>
+    <script src="script1.js"></script>
 </body>
 </html>
